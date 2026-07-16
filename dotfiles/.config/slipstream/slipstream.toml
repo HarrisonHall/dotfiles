@@ -733,6 +733,10 @@ tags = ["news", "science"]
 url = "https://profmattstrassler.com/feed/"
 tags = ["science"]
 
+[feeds.quanta-magazine]
+url = "https://www.quantamagazine.org/feed/"
+tags = ["zine", "science"]
+
 
 ## Gaming:
 
@@ -786,7 +790,7 @@ author = "Fujimoto"
 [feeds.shen-comics]
 url = "https://reddit.com/user/shenanigansen/submitted/.rss"
 tags = ["comics", "fun", "funny"]
-author = "Shad"
+author = "Shen"
 headers = { user-agent = "miniflux" }
 retry_count = 5
 
