@@ -284,17 +284,6 @@
 .modules-center {
 }
 
-#battery,
-#network,
-#idle_inhibitor,
-#pulseaudio,
-#custom-alsa,
-#backlight {
-  /* margin-bottom: 0.4em; */
-  /* margin-top: 0.4em; */
-  padding-left: 0.5em;
-}
-
 #custom-music,
 #tray,
 #backlight,
