@@ -132,10 +132,10 @@ bin_path = "chawan-0-5-2-linux-amd64"
 checksum = "sha256:ccb748d943ac731977d1cecce9e9e1864ab1cac1825e11134968bf964e1468cd"
 
 [tools."http:radicle"]
-url = "https://files.radicle.dev/releases/latest/radicle-1.10.3-x86_64-unknown-linux-musl.tar.xz"
-version = "1.10.3"
-bin_path = "radicle-1.10.3-x86_64-unknown-linux-musl/bin"
-checksum = "sha256:3d78e3ffc17f9e6eca7fcd3acc439f2252060532eb457cf17f2747fed4cc6751"
+url = "https://files.radicle.dev/releases/latest/radicle-1.11.0-x86_64-unknown-linux-musl.tar.xz"
+version = "1.11.0"
+bin_path = "radicle-1.11.0-x86_64-unknown-linux-musl/bin"
+checksum = "sha256:91b92c9d44c801b5c3c414dd73ea5f7c2da5f066aaf21e45dcba4fcac1a22c5a"
 
 # [tools."http:aerc"]
 # url = "https://git.sr.ht/~rjarry/aerc/archive/0.22.0.tar.gz"
