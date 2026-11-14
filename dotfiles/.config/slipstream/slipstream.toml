@@ -491,7 +491,7 @@ tags = ["blog", "hacking"]
 [feeds.ratfactor]
 url = "https://ratfactor.com/atom.xml"
 tags = ["blog", "hacking"]
-author = "Dave Gauer"
+author = "Ratfactor (Dave Gauer)"
 
 [feeds.drewdevault]
 url = "https://drewdevault.com/blog/index.xml"
@@ -528,9 +528,10 @@ url = "https://wesmckinney.com/archives.xml"
 tags = ["blog", "hacking"]
 author = "Wes McKinney"
 
-[feeds.worm-blossom]
-url = "https://worm-blossom.org/rss.xml"
-tags = ["blog", "hacking"]
+# TODO: Some weird parsing issue causes all entries to be new?
+# [feeds.worm-blossom]
+# url = "https://worm-blossom.org/rss.xml"
+# tags = ["blog", "hacking"]
 
 # TODO: Some weird parsing issue causes all entries to be new?
 # [feeds.willow]
@@ -587,6 +588,16 @@ url = "https://www.startingfromnix.com/feed"
 tags = ["blog", "literature", "philosophy"]
 author = "Nix"
 
+[feeds.bunnie]
+url = "https://www.bunniestudios.com/blog/feed/"
+tags = ["blog", "hacking"]
+author = "bunnie (Andrew Huang)"
+
+[feeds.xous]
+url = "https://xous.dev/index.xml"
+tags = ["blog", "hacking"]
+author = "xous"
+
 # [feeds.]
 # url = ""
 # tags = ["blog", "hacking"]
@@ -627,6 +638,30 @@ exclude = ["coupons", "deals", "the best", " ai "]
 exclude-titles = [" ai", "-ai", "llm", "agents"]
 exclude-tags = ["prime", "amazon", "deals", "smart home", "buying guide", "gift guide", "cast"]
 
+[feeds.aws-status]
+url = "https://status.aws.amazon.com/rss/all.rss"
+tags = ["status"]
+headers = { user-agent = "miniflux" }
+
+[feeds.gcp-status]
+url = "https://status.cloud.google.com/en/feed.atom"
+tags = ["status"]
+headers = { user-agent = "miniflux" }
+
+[feeds.azure-status]
+url = "https://rssfeed.azure.status.microsoft/en-us/status/feed/"
+tags = ["status"]
+headers = { user-agent = "miniflux" }
+
+[feeds.github-status]
+url = "https://www.githubstatus.com/history.rss"
+tags = ["status"]
+headers = { user-agent = "miniflux" }
+
+[feeds.discord-status]
+url = "https://discordstatus.com/history.rss"
+tags = ["status"]
+headers = { user-agent = "miniflux" }
 
 ## Japanese:
 
@@ -1225,6 +1260,7 @@ tag_allowlist = [
   "funny",
   "filtered",
   "releases",
+  "status",
 ]
 tag_blocklist = [
   "satire",
