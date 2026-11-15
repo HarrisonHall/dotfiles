@@ -36,7 +36,7 @@ jujutsu = "latest"
 "conda:make" = "latest"
 "tmux" = "3.6b"
 
-# Core utilities
+# Core utilities:
 atuin = "latest"
 bottom = "latest"
 # d2 = "latest"
@@ -123,10 +123,10 @@ pitchfork = "latest"
 gopass = "latest"
 
 [tools."http:cha"]
-url = "https://git.sr.ht/~bptato/chawan/refs/download/v0.4.2/chawan-0-4-2-linux-amd64.tar.xz"
-version = "0.4.2"
-bin_path = "chawan-0-4-2-linux-amd64"
-checksum = "sha256:f1f7e07a3eb6439e14e08f3913cdd8fc94861621b0af79c4b9cf1f1080071051"
+url = "https://git.sr.ht/~bptato/chawan/refs/download/v0.5.2/chawan-0-5-2-linux-amd64.tar.xz"
+version = "0.5.2"
+bin_path = "chawan-0-5-2-linux-amd64"
+checksum = "sha256:ccb748d943ac731977d1cecce9e9e1864ab1cac1825e11134968bf964e1468cd"
 
 [tools."http:radicle"]
 url = "https://files.radicle.dev/releases/latest/radicle-1.10.3-x86_64-unknown-linux-musl.tar.xz"

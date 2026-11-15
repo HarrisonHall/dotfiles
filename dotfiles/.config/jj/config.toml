@@ -15,7 +15,7 @@ fresh = ["new", "trunk()"]
 tug = ["bookmark", "move", "--from", "heads(::@- & bookmarks())", "--to", "@"]
 tug- = ["bookmark", "move", "--from", "heads(::@- & bookmarks())", "--to", "@-"]
 mine = ["bookmark", "list", "-r", "mine()"]
-pr-log = ["log", "--reversed", "-r", "main..@", "-T", "pr", "-G"]
+pr-log = ["log", "--reversed", "-r", "trunk()..@", "-T", "pr", "-G"]
 rad-patch = ["util", "exec", "--", "fish", "-c", """
 VISUAL=$EDITOR git push rad HEAD:refs/patches
 """, ""]
