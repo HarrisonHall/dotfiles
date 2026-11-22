@@ -612,6 +612,11 @@ url = "https://www.coryd.dev/feeds/snippets.xml"
 tags = ["blog", "hacking"]
 author = "Cory Dransfeldt"
 
+[feeds.hogg-haus]
+url = "https://hogg.haus/index.xml"
+tags = ["blog", "hacking"]
+author = "D42H5"
+
 # [feeds.]
 # url = ""
 # tags = ["blog", "hacking"]

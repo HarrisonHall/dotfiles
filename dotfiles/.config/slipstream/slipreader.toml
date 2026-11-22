@@ -42,16 +42,15 @@ command = [
     --silent \
     -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" \
     {{link.url}} \
+  | sed --expression "s/<img.*src=.*\\/>//g" \
+  | sed --expression "s/<img.*src=.*<\\/img>//g" \
+  | sed --expression "s/<img.*>//g" \
   | pandoc \
     --from html \
     --to gfm-raw_html \
     -o - \
   | prettier --parser markdown \
-  | bat \
-    --color=always \
-    --language=markdown \
-    --terminal-width={{terminal.width}} \
-    -
+  | glow --images=false -s ~/.config/glamour/styles/catppuccin-mocha.json
   """
 ]
 
