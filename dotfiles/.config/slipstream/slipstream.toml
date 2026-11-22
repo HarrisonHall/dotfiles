@@ -216,6 +216,10 @@ tags = ["aggregate", "news", "fun"]
 [feeds.bubbles-briefing.substitutions]
 "\\[🫧 Open on Bubbles\\]\\(.*\\)" = ""
 
+[feeds."tildes.net"]
+url = "https://tildes.net/topics.atom"
+tags = ["aggregate", "fun", "news"]
+
 # Additional news sites:
 # - https://finviz.com/
 
@@ -598,6 +602,16 @@ url = "https://xous.dev/index.xml"
 tags = ["blog", "hacking"]
 author = "xous"
 
+[feeds.cory-dransfeldt]
+url = "https://www.coryd.dev/feeds/posts.xml"
+tags = ["blog", "hacking"]
+author = "Cory Dransfeldt"
+
+[feeds.cory-dransfeldt-snippets]
+url = "https://www.coryd.dev/feeds/snippets.xml"
+tags = ["blog", "hacking"]
+author = "Cory Dransfeldt"
+
 # [feeds.]
 # url = ""
 # tags = ["blog", "hacking"]
@@ -627,9 +641,10 @@ tags = ["blog", "hacking"]
 url = "https://letsencrypt.org/feed.xml"
 tags = ["blog", "hacking"]
 
-[feeds."shattered.io"]
-url = "https://shattered.io/feed/"
-tags = ["hacking", "security"]
+# WTF is this ai slop???
+# [feeds."shattered.io"]
+# url = "https://shattered.io/feed/"
+# tags = ["hacking", "security"]
 
 [feeds.wired]
 url = "https://www.wired.com/feed/rss"

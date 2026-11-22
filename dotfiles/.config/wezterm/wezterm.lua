@@ -119,6 +119,12 @@ wezterm.on("window-resized", function(window)
 end);
 
 -- Handle urls surrounded by parenthesis.
+-- Example:
+-- https://hachha.dev
+-- [foo](https://hachha.dev)
+-- ["https://hachha.dev"](https://hachha.dev)
+-- 'https://hachha.dev'
+-- "https://hachha.dev"
 config.hyperlink_rules = {
   -- Matches: a URL in parens: (URL)
   {
@@ -144,19 +150,37 @@ config.hyperlink_rules = {
     format = '$1',
     highlight = 1,
   },
-  -- Then handle URLs not wrapped in brackets
+  -- Implicit mailto link
   {
-    -- Before
-    --regex = '\\b\\w+://\\S+[)/a-zA-Z0-9-]+',
-    --format = '$0',
-    -- After
-    regex = '[^(]\\b(\\w+://\\S+[)/a-zA-Z0-9-]+)',
+    regex = '\\b\\w+@[\\w-]+(\\.[\\w-]+)+\\b',
+    format = 'mailto:$0',
+  },
+  -- Quoted link
+  {
+    regex = '"(\\w+://\\S+)"',
     format = '$1',
     highlight = 1,
   },
-  -- implicit mailto link
+  -- Quoted link.
   {
-    regex = '\\b\\w+@[\\w-]+(\\.[\\w-]+)+\\b',
+    regex = '\'(\\w+://\\S+)\'',
+    format = '$1',
+    highlight = 1,
+  },
+  -- Markdown link.
+  {
+    regex = '[(\\w+://\\S+)]\\(.*\\)',
+    format = '$1',
+    highlight = 1,
+  },
+  -- Default handling.
+  -- https://github.com/wezterm/wezterm/issues/3803
+  {
+    regex = [[\b\w+://(?:[^\s()<>"'`]|\((?:[^\s()<>]|\([^\s()<>]*\))*\))*(?:[\w/#=&%~+-]|\((?:[^\s()<>]|\([^\s()<>]*\))*\))]],
+    format = '$0',
+  },
+  {
+    regex = [[\b[\w.+-]+@[\w-]+(\.[\w-]+)+\b(?!:)]],
     format = 'mailto:$0',
   },
 }
