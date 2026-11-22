@@ -21,7 +21,6 @@
     wayland-protocols  # Other wayland stuffs
 
     # Essential
-    unstable.ashell  # Core bar
     # mako  # Wayland notification daemon
     mate-polkit  # Polkit
     networkmanagerapplet  # Network manager bar applet
@@ -93,15 +92,6 @@
     serviceConfig.Restart = "on-failure";
     environment = lib.mkForce {};
     conflicts = ["niri-ashell.service"];
-  };
-  systemd.user.services."niri-ashell" = {
-    enable = false;
-    serviceConfig.ExecStart = "${pkgs.unstable.ashell}/bin/ashell";
-    wantedBy = ["niri.service"];
-    after = [ "graphical-session.target" ];
-    serviceConfig.Restart = "on-failure";
-    environment = lib.mkForce {};
-    conflicts = ["niri-waybar.service"];
   };
   systemd.user.services."niri-mako" = {
     enable = true;

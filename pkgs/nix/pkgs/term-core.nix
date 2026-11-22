@@ -15,7 +15,6 @@
 
     # Core tools
     git  # 'nuff said
-    mosh  # UDP SSH
     tree  # Display directory structure tree
 
     # Core utilities

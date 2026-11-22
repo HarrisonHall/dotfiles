@@ -5,7 +5,6 @@
 {
   users.users.${user}.packages = with pkgs; [
     # Essential
-    discord  # Discord, but with more features!
     firefox  # Browser
     wezterm  # Backup terminal
 

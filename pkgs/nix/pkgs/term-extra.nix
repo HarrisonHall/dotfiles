@@ -33,7 +33,5 @@
     atomicparsley  # Music metadata editor
     localsend  # Send things on the same network
     # mdbook  # Convert markdown to books
-    # monolith  # Archive web-pages
-    yt-dlp  # Youtube+ downloader
   ];
 }
