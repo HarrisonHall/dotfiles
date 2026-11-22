@@ -91,10 +91,10 @@ if status is-interactive
     function ssh --wraps ssh -d "SSH with tmux"
         if test -n "$_mosh"
             echo "Using `mosh $argv`"
-            $_mosh $argv -- /bin/sh -c 'tmux new-session -A -s main'
+            $_mosh $argv -- /usr/bin/env sh -c 'tmux new-session -A -s main'
         else
             echo "Using `ssh $argv`"
-            $_ssh $argv -t -- /bin/sh -c 'tmux new-session -A -s main'
+            $_ssh $argv -t -- /usr/bin/env sh -c 'tmux new-session -A -s main'
         end
     end
     alias mosh ssh
