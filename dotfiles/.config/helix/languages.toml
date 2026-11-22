@@ -14,6 +14,10 @@ args = []
 command = "biome"
 args = ["lsp-proxy"]
 
+[language-server.djlint]
+command = "djlint"
+args = ["--lsp"]
+
 [language-server.tempsnip-lsp]
 command = "tempsnip-lsp"
 args = []
@@ -76,3 +80,10 @@ formatter = { command = "prettier", args = ["--parser", "yaml"] }
 name = "zig"
 auto-format = true
 # soft-wrap = {enable = true, max-wrap = 25, max-indent-retain = 40, wrap-indicator = "↪", wrap-at-text-width = true}
+
+[[language]]
+name = "glimmer"
+file-types = ["hbs", "html.hbs"]
+language-servers = ["djlint"]
+formatter = { command = "djlint", args = ["-", "--profile", "handlebars", "--reformat", "--quiet"] }
+auto-format = true

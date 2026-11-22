@@ -6,9 +6,12 @@ Balatro
 BigSword
 CNO
 Catppuccin
+Dopp
+ECS
 Erren
 Evangelion
 FastAPI
+GDScript
 GameMaker
 Ghostty
 Gitea
@@ -23,6 +26,7 @@ Macroquad
 Miniflux
 Mise
 Morningbot
+Multivariable
 Nano
 Naruto
 Niri
@@ -39,6 +43,7 @@ SRS
 Scaredy
 SenseHat
 Smallville
+Sokoban
 Steamworks
 Tofugu
 Toki
@@ -49,11 +54,16 @@ WearOS
 Wezterm
 caldav
 gamedev
+gitown
 hachha
+hadll
 isekai
+ish
+loosey
 openssl
 otome
 pachinko
+piders
 polkit
 raylib
 strava
