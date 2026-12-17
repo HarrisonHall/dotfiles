@@ -7,10 +7,10 @@
 # is also set here.
 
 [flags]
-hide_avg_cpu = false
+cpu.hide_avg_cpu = false
 dot_marker = false
 rate = "500ms"
-cpu_left_legend = true
+cpu.left_legend = true
 current_usage = false
 unnormalized_cpu = false
 group_processes = true
@@ -29,7 +29,7 @@ tree = true
 show_table_scroll_position = true
 process_command = true
 # enable_gpu_memory = true
-enable_cache_memory = true
+memory_graph.cache_memory = true
 retention = "10m"
 
 [processes]
