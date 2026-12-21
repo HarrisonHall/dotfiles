@@ -82,9 +82,6 @@ if status is-interactive
         /etc/profiles/per-user/$USER/share/man
     type -f busybox 2&>/dev/null && set -e MANPAGER
 
-    ## Alias slipstream.
-    alias slipr "slipstream -c ~/.config/slipstream/slipreader.toml read"
-
     ## Configure SSH.
     set _ssh (which ssh 2>/dev/null)
     set _mosh (which mosh 2>/dev/null)

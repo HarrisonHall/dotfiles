@@ -658,6 +658,11 @@ exclude = ["coupons", "deals", "the best", " ai "]
 exclude-titles = [" ai", "-ai", "llm", "agents"]
 exclude-tags = ["prime", "amazon", "deals", "smart home", "buying guide", "gift guide", "cast"]
 
+[feeds.404media]
+url = "https://www.404media.co/rss/"
+tags = ["tech"]
+exclude = ["coupons", "deals"]
+
 [feeds.aws-status]
 url = "https://status.aws.amazon.com/rss/all.rss"
 tags = ["status"]
