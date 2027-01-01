@@ -13,7 +13,7 @@ $hostname\
 $localip\
 $directory\
 $package\
-${custom.jj}\
+$vcs\
 $docker_context\
 $c\
 $cmake\
@@ -31,7 +31,6 @@ $aws\
 $direnv\
 $env_var\
 $mise\
-$custom\
 $sudo\
 $cmd_duration\
 $line_break\
@@ -52,20 +51,48 @@ vimcmd_symbol = "[?](bold green)"
 [directory]
 style = "sky bold"
 
-[custom.jj]
-command = "prompt"
-format = "$output"
-ignore_timeout = true
-shell = ["starship-jj", "--ignore-working-copy", "starship"]
-use_stdin = false
-when = true
-
 [git_status]
 disabled = true
 
 [git_commit]
 disabled = true
 
+[jj_change]
+format = "[jj:](bold blue)$change"
+prefix_style = "bold pink"
+# suffix_style = "dimmed"
+# change_offset_style = "bold black"
+change_hash_length = 4
+
+[jj_bookmark]
+truncation_length = 16
+
+[jj_status]
+description_empty = "○"
+description_present = "●"
+
+# custom module for jj status
+[custom.jj_desc]
+description = "The jj description"
+when = "jj --ignore-working-copy root"
+symbol = ""
+style = "blue bold"
+command = '''
+jj log --revisions @ --no-graph --ignore-working-copy --color always --limit 1 --template '
+  separate(" ",
+    raw_escape_sequence("\x1b[1;32m") ++ if(empty, "(empty)"),
+    raw_escape_sequence("\x1b[1;32m") ++ coalesce(
+      truncate_end(24, description.first_line(), "…"),
+      "(no description set)",
+    ) ++ raw_escape_sequence("\x1b[0m"),
+  )
+'
+'''
+
+[vcs]
+order = ["jj", "git"]
+git_modules = "$git_branch"
+jj_modules = "$jj_change $jj_status$jj_bookmark${custom.jj_desc}"
 
 [palettes.catppuccin_macchiato]
 rosewater = "#f4dbd6"
