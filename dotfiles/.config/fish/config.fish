@@ -48,9 +48,9 @@ if status is-interactive
     set -x DELTA_PAGER "bat -p"
 
     ## Set fetching aliases.
-    alias fetch "fastfetch -l small -s os:kernel:deshell:de:wm:wmtheme:theme:icons:terminal:cpu:memory:disk"
-    alias fetch-min nitch
-    alias fetch-max fastfetch
+    alias fetch "fastfetch -l small -s title:os:kernel:deshell:de:wm:wmtheme:theme:icons:terminal:cpu:memory:disk:uptime:shell:packages:memory:colors"
+    alias fetch-min "fastfetch -l small --structure title:os:kernel:uptime:shell:packages:memory:colors"
+    alias fetch-max "fastfetch --config all"
     alias neofetch fastfetch
     alias screenfetch fastfetch
 

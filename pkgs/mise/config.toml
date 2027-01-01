@@ -29,42 +29,45 @@ use_git_credentials = true
 
 [tools]
 # Core tools:
-bat = "latest"
-eza = "latest"
-helix = "latest"
-jujutsu = "latest"
-"conda:make" = "latest"
+bat = "0.26.1"
+eza = "0.23.5"
+"conda:fish" = "4.10.0"
+helix = "25.07.1"
+jujutsu = "0.47.1"
+"conda:make" = "4.4.1"
 "tmux" = "3.6b"
 
 # Core utilities:
-atuin = "latest"
-bottom = "latest"
-# d2 = "latest"
-delta = "latest"
-difftastic = "latest"
-# "cargo:elio" = "latest"
-jq = "latest"
+atuin = "18.24.5"
+"conda:bash" = "5.3"
+bottom = "0.15.0"
+"conda:curl" = "8.23.0"
+delta = "0.20.1"
+difftastic = "0.72.0"
+"conda:file" = "5.48"
+"conda:git" = "2.56.1"
+jq = "1.8.2"
 "cargo:mergiraf" = "latest"
-mosh = "latest"
+mosh = "1.4.0"
 ripgrep = "latest"
-"pipx:tmuxp" = "latest"
-yazi = "latest"
-yq = "latest"
-zoxide = "latest"
+"pipx:tmuxp" = "1.76.0"
+"conda:unzip" = "6.0"
+"conda:wget" = "1.25.0"
+yazi = "26.9.1"
+yq = "4.54.2"
+"conda:zip" = "3.0"
+zoxide = "0.10.0"
 
 # Advanced utilities:
 "cargo:biff-datetime-cli" = "latest"
 "cargo:cargo-zigbuild" = "latest"
-# "cargo:cfait" = "latest"
 d2 = "latest"
-# dig = "latest"
 dua = "latest"
 dust = "latest"
-fastfetch = "latest"
+fastfetch = "2.71.0"
 fd = "latest"
 fzf = "latest"
-# gh = "latest"
-glow = "latest"
+glow = "3.1.1"
 hexyl = "latest"
 just = "latest"
 lnav = "latest"
@@ -73,32 +76,29 @@ lnav = "latest"
 "cargo:radicle-tui" = "latest"
 rclone = "latest"
 ripgrep-all = "latest"
-"cargo:scooter" = "latest"
 sd = "latest"
 "cargo:slipstream-cli" = "latest"
-starship = "latest"
-# "cargo:starship-jj" = "latest"
+starship = "1.28.1"
 "cargo:swpui" = "latest"
 "tealdeer" = "latest"
-"cargo:tokei" = "latest"
+"tokei" = "latest"
 viddy = "latest"
 "pipx:yt-dlp" = "latest"
 "cargo:zk-cli" = "latest"
 
 # Platforms:
 uv = "latest"
-zig = "latest"
 rust = "latest"
 go = "latest"
-python = "latest"
-ruff = "latest"
+python = "3.15.2"
 node = "latest"
 
 # Language support:
 harper-ls = "latest"
-marksman = "latest"
-prettier = "latest"
-ty = "latest"
+marksman = "2026-12-18"
+prettier = "3.9.6"
+ruff = "0.17.8"
+ty = "1.5.0"
 
 # typst = "latest"
 # typstyle = "latest"
@@ -107,12 +107,9 @@ ty = "latest"
 # "cargo:ouch" = "latest"
 
 # Some core tools need to be istalled via the package manager:
-# bash, fish, git, tree, mosh, wget, zip, unzip
 # colordiff, file, gnupg, kbd, xdg-utils
-# nitch, slides, yt-dlp
 # systemctl-tui, procs, fselect
-# ouch,
-# ltex-ls, 
+# ltex-ls
 
 # Deps:
 usage = "latest"
@@ -148,6 +145,21 @@ checksum = "sha256:91b92c9d44c801b5c3c414dd73ea5f7c2da5f066aaf21e45dcba4fcac1a22
 # version = "2.7.3"
 # bin_path = ""
 # checksum = "sha256:"
+
+# Unused tools:
+# "cargo:bacon" = "latest"
+# "cargo:cfait" = "latest"
+# d2 = "latest"
+# dig = "latest"
+# direnv = "latest"
+# "cargo:elio" = "latest"
+# gh = "latest"
+# mdbook = "latest"
+# "aqua:ouch-org/ouch" = "latest"
+# "cargo:scooter" = "latest"
+# "aqua:maaslalani/slides" = "latest"
+# zig = "latest"
+# zellij = "latest"
 
 [tasks.edit]
 description = "Edit the global mise config."

@@ -11,7 +11,6 @@
     patchelf  # Patch binaries
     ## LSP
     nil  # Nix LSP
-    # tinymist  # Typst LSP
     ## Toolchains
     # platformio-core
 
@@ -20,7 +19,6 @@
     gparted  # Disk management
     imagemagick  # Image commands like convert
     pandoc  # File conversion
-    slides  # Markdown presentation tool
     wireguard-tools  # Wireguard CLI
     xsel  # X selection util
     
@@ -32,6 +30,5 @@
     # Extra tools
     atomicparsley  # Music metadata editor
     localsend  # Send things on the same network
-    # mdbook  # Convert markdown to books
   ];
 }

@@ -26,8 +26,6 @@ Requirements are necessary to get the rest of the configuration running.
 - gnupg
 - kbd
 - xdg-utils
-- macchina
-- nitch
 - yt-dlp
 - systemctl-tui
 - procs
