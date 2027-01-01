@@ -9,7 +9,7 @@ windows:
     panes:
       - btm
       # - viddy --interval 4 --no-title task rc._forcecolor:on
-      - cfait
+      # - cfait
       - clear
   - window_name: news
     layout: main-vertical
